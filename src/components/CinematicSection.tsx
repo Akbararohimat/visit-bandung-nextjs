@@ -37,7 +37,7 @@ export default function CinematicSection() {
             and unforgettable journeys around Bandung.
           </p>
 
-          <button className="mt-10 rounded-full bg-[#E86A33] px-8 py-4 font-semibold transition hover:scale-105">
+          <button className="mt-10 rounded-full bg-[#E86A33] px-8 py-6 font-semibold transition hover:scale-105">
             Start Exploring
           </button>
         </div>

@@ -10,7 +10,7 @@ const images = [
 
 export default function GallerySection() {
   return (
-    <section className="overflow-hidden bg-[#101820] py-24">
+    <section className="overflow-hidden bg-[#101820] py-20">
       <div className="mb-12 px-8">
         <p className="text-sm uppercase tracking-[0.3em] text-[#E86A33]">
           Memories
